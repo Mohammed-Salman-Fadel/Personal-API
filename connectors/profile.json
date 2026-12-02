@@ -1,0 +1,110 @@
+{
+  "name": "Mohammed Salman Fadel",
+  "headline": "AI and Software Developer",
+  "summary": "Software Engineering graduate with internship experience in AI engineering and machine learning. Interested in machine learning, data science, and artificial intelligence, with hands-on experience building AI agents and language models.",
+  "location": {
+    "city": "Bustos",
+    "province": "Bulacan",
+    "country": "Philippines"
+  },
+  "contact": {
+    "email": "msalmanfadel2004@gmail.com"
+  },
+  "links": {
+    "github": "https://github.com/Mohammed-Salman-Fadel"
+  },
+  "education": [
+    {
+      "institution": "Atilim University",
+      "country": "Turkey",
+      "degree": "Bachelor of Science",
+      "field": "Software Engineering",
+      "start_year": 2022,
+      "end_year": 2026,
+      "cgpa": 3.48,
+      "minor": {
+        "field": "Business Administration",
+        "cgpa": 3.37
+      }
+    }
+  ],
+  "experience": [
+    {
+      "organization": "FPT Software",
+      "title": "AI Engineering Intern",
+      "location": {
+        "city": "Hanoi",
+        "country": "Vietnam"
+      },
+      "start_date": "2026-08-03",
+      "end_date": "2026-10-30",
+      "highlights": [
+        "Worked on three internal projects.",
+        "Worked on a Skills Insight AI agent that helped managers access employee skills, course learning, and certification information."
+      ]
+    },
+    {
+      "organization": "B.E.A.R. TELL",
+      "title": "Machine Learning Intern",
+      "location": {
+        "city": "Ankara",
+        "country": "Turkey"
+      },
+      "start_date": "2025-06-02",
+      "end_date": "2025-08-29",
+      "highlights": [
+        "Built a language model from scratch using machine learning frameworks."
+      ]
+    }
+  ],
+  "skills": {
+    "programming_languages": [
+      "C#",
+      "C",
+      "C++",
+      "SQL",
+      "JavaScript",
+      "Java",
+      "Python",
+      "Dart",
+      "Rust"
+    ],
+    "web_technologies": ["HTML", "CSS", "React"],
+    "ai_and_automation": [
+      "LangChain",
+      "n8n",
+      "AutoGen",
+      "CrewAI",
+      "OpenAI SDK",
+      "PyTorch",
+      "TensorFlow"
+    ],
+    "data_science": [
+      "NumPy",
+      "Pandas",
+      "Matplotlib",
+      "Seaborn",
+      "scikit-learn"
+    ],
+    "cloud_and_devops": ["AWS", "Azure", "Docker", "Kubernetes"],
+    "development_tools": ["Git", "GitHub", "Google Colab", "Jupyter Notebook"]
+  },
+  "languages": [
+    {
+      "language": "English",
+      "proficiency": "Native"
+    },
+    {
+      "language": "Tagalog",
+      "proficiency": "Proficient"
+    },
+    {
+      "language": "Arabic",
+      "proficiency": "Proficient"
+    },
+    {
+      "language": "Turkish",
+      "proficiency": "Limited working proficiency"
+    }
+  ]
+}

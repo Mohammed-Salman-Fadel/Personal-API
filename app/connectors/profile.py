@@ -1,10 +1,10 @@
 from fastapi import FastAPI
 import json
+from ..app.main import api
 
 with open('connectors/profile.json', 'r') as prof:
     profile = json.loads(prof.read())
 
-api = FastAPI()
 
 # HTTP METHODS
 # ? GET
@@ -49,11 +49,3 @@ def get_skills():
 @api.get('/languages')
 def get_languages():
     return profile["languages"]
-
-
-
-# POST
-
-# PUT
-
-# DELETE

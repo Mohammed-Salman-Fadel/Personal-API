@@ -1,6 +1,6 @@
 from fastapi import FastAPI
 import json
-from ..app.main import api
+from app.main import api
 
 with open('connectors/profile.json', 'r') as prof:
     profile = json.loads(prof.read())
@@ -8,6 +8,11 @@ with open('connectors/profile.json', 'r') as prof:
 
 # HTTP METHODS
 # ? GET
+@api.get('/')
+def main():
+    return "Hello World"
+
+
 @api.get('/profile')
 def index():
     return {"name": profile}

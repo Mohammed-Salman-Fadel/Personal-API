@@ -1,12 +1,12 @@
 from fastapi import FastAPI
-from ..app.main import api
+from app.main import api 
 
 owner = "Mohammed Salman Fadel"
 repos = ["", ""]
 
 
 @api.get('/repos/{owner}/{repos[0]}')
-def 
+
 
 @api.get('/repos/{owner}/{repo}/languages')
 
